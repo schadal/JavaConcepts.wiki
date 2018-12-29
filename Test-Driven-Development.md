@@ -8,3 +8,6 @@ For this, we need java and eclipse setup. TDD is nothing but tests driving the c
 About testcase
 - Write a test case to support single piece of logic.
 
+Integration Test:
+* To test end to end test is integration testing.
+
