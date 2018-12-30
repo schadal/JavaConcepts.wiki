@@ -26,4 +26,5 @@ For this, we need java and eclipse setup. TDD is nothing but tests driving the c
 * Integration Testing is integral part of agile development. Where we would like all changes or enhancements to the code after unit testing are continuously integrated into one piece of code and tested.
 
 **Stub Based Testing**
-The stub based testing is important 
+The stub based testing is important to test the functionality without real connection to the service. See the diagram - ![TDD Stub Diagram](https://github.com/schadal/JavaConcepts/blob/master/Image%2012-30-18%20at%202.36%20PM.jpg)
+
