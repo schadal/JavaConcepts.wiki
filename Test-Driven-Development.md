@@ -28,3 +28,10 @@ For this, we need java and eclipse setup. TDD is nothing but tests driving the c
 **Stub Based Testing**
 The stub based testing is important to test the functionality without real connection to the service. See the diagram - ![TDD Stub Diagram](https://github.com/schadal/JavaConcepts/blob/master/Image%2012-30-18%20at%202.36%20PM.jpg)
 
+**Understanding Mocks, Stubs, Spy, Tautologies using Mockito for Testing**
+Tautology: Make sure not to write any code implementation otherwords logic in any test case. Each test case should tackle one use case. The more the test cases the better it is...for example. To validate prime numbers we need atleast 2 cases - first to validate prime numbers and next to validate non-prime numbers. 
+
+What is SPY?
+spy is a mechanism built into Mockito that tells the mockito classes not to run underlying method implementations but to return the given value. It is very helpful when the variables are privately defined within the scope of a method and there is no way for the developer to override the functionality. 
+Ex: @Spy (class variable)
+doReturn(value).when(class).method();
